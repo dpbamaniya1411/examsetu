@@ -5,15 +5,12 @@
 <section class="card hidden" id="profileCard"><h3>વિદ્યાર્થી પ્રોફાઇલ</h3><div id="profileInfo" class="status"></div><div id="historyStats" class="stats"><div class="stat"><b>0</b><span>કુલ ટેસ્ટ</span></div><div class="stat"><b>0%</b><span>સરેરાશ</span></div><div class="stat"><b>0</b><span>કુલ પ્રશ્નો</span></div></div><div class="row"><button id="refreshHistory">ટેસ્ટ હિસ્ટ્રી Refresh કરો</button><button id="hideHistory" style="background:#64748b">બંધ કરો</button></div><h3>ટેસ્ટ હિસ્ટ્રી</h3><div id="historyStatus" class="muted">તમારા અગાઉના પરિણામો અહીં દેખાશે.</div><div id="historyList"></div><h3>📊 વિષયવાર પ્રદર્શન</h3><div id="subjectPerformance" class="status">વિષયવાર પ્રદર્શન લોડ થઈ રહ્યું છે...</div></section>
 
 <section class="card"><h3>🏆 Top 10 Leaderboard</h3><p class="muted">સૌથી વધુ સરેરાશ સ્કોર ધરાવતા વિદ્યાર્થીઓ.</p><button id="refreshLeaderboard" type="button">Leaderboard Refresh કરો</button><div id="leaderboardBox" class="status">Leaderboard લોડ થઈ રહ્યું છે...</div></section>
-<section class="card">
+<section class="card" id="studyMaterialCard">
 <h3>📚 Study Material</h3>
-<p class="muted">વિષય અને પ્રકરણ પ્રમાણે અભ્યાસ નોંધો વાંચો.</p>
-<div class="card" style="background:#f8fbff;margin:10px 0">
-<b>વિજ્ઞાન — આપણી આસપાસના પદાર્થો</b>
-<p class="muted">ગુજરાતી PDF Notes</p>
-<a href="https://drive.google.com/file/d/1w9HSghST4fqrhVkjrGzU1G-wvVxAlndP/view?usp=drivesdk" target="_blank" rel="noopener" style="display:block;text-align:center;background:#1762b2;color:white;text-decoration:none;padding:12px;border-radius:9px;font-weight:bold">📖 PDF વાંચો / ખોલો</a>
-</div>
-</section>
+<p><b>વિજ્ઞાન — આપણી આસપાસના પદાર્થો</b></p>
+<p>આ પ્રકરણની PDF નોંધો અહીંથી વાંચો.</p>
+<a href="https://drive.google.com/file/d/1w9HSghST4fqrhVkjrGzU1G-wvVxAlndP/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 16px;background:#1769aa;color:white;border-radius:8px;text-decoration:none;font-weight:600">📖 PDF વાંચો / ખોલો</a>
+</section><!-- EXAMSETU_STUDY_MATERIAL_CARD -->
 <section class="card"><h3>વિષય પસંદ કરો</h3><select id="subject"><option value="">બધા વિષય</option></select><select id="chapter"><option value="">બધા પ્રકરણ</option></select><button id="load">MCQ પ્રેક્ટિસ શરૂ કરો</button><button id="mockStart">Mock Test શરૂ કરો (25 પ્રશ્નો | 30 મિનિટ)</button><div id="status" class="status">Active MCQ લોડ કરવા બટન દબાવો.</div></section>
 <section id="quiz" class="card hidden"><div class="row"><b id="counter"></b><b id="score" style="text-align:right"></b></div><p id="q"></p><div id="opts"></div><button id="check">જવાબ ચકાસો</button><div id="feedback"></div><div class="row"><button id="prev">પાછળ</button><button id="next">આગળ</button></div></section>
 <section id="mock" class="card hidden"><div class="row"><b id="mockCounter"></b><b id="timer" style="text-align:right;color:#b42318">30:00</b></div><p id="mockQ"></p><div id="mockOpts"></div><div class="row"><button id="mockPrev">પાછળ</button><button id="mockNext">આગળ</button></div><button id="mockSubmit" style="background:#16803c">ટેસ્ટ પૂર્ણ કરો અને પરિણામ જુઓ</button><div id="mockResult"></div></section>
